@@ -1,2 +1,9 @@
-# vsphere-terraform-ubuntu-nat-deploy
-vsphere terraform ubuntu nat automation deploy
+# vsphere-terraform-ubuntu-deploy
+vsphere terraform Ubuntu 24 automation deploy.
+
+Added a network interface to the virtual machine configuration and set up NAT.
+
+
+
+
+
